@@ -178,6 +178,19 @@ off as `clips_ready`.
 
 **Input:** `Frogs/`. **Output:** `Cropped_Frogs_Audios/` (flat `.wav` clips + `frog_clip_log.csv`).
 
+#### Finding a clip's Xeno-Canto ID
+
+Clip filenames (`<Genus>_<species>_<N>.wav`) don't include the Xeno-Canto ID.
+To find it, look the clip up in `frog_clip_xc_lookup.csv`, or use the
+functions in `Frog_XC_Lookup.ipynb`:
+
+```python
+xc_lookup('Pelodytes_ibericus_17.wav')['xc_id']   # 'XC971918'
+```
+
+Each row also gives the recording's Xeno-Canto link and where the clip starts
+and ends within it.
+
 ---
 
 ### 6. `Processing_Frog_Spectrograms.ipynb` (frogs, single-burst)
